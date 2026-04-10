@@ -1,0 +1,36 @@
+{
+  "name": "@yhn/sdk",
+  "version": "1.0.0",
+  "description": "Official SDK for y.hn — The shortest URL shortener. Create, manage, and track short links programmatically.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "url-shortener",
+    "short-links",
+    "link-shortener",
+    "yhn",
+    "y.hn",
+    "bitly-alternative",
+    "link-analytics",
+    "link-tracking",
+    "qr-code",
+    "utm-tracking"
+  ],
+  "author": "y.hn <support@y.hn> (https://y.hn)",
+  "license": "MIT",
+  "homepage": "https://y.hn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/97wow/yhn-sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/97wow/yhn-sdk/issues"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
